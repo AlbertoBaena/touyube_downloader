@@ -88,7 +88,6 @@ def download_mp3(url, destination_folder):
     os.makedirs(destination_folder, exist_ok=True)
 
     options = {
-        'extractor_args': {'youtube': {'player_client': ['android']}},
         'format': 'bestaudio[ext=m4a]/bestaudio/best',
         'hls_prefer_native': True,
         'allow_unplayable_formats': False,
@@ -123,8 +122,7 @@ def download_mp4(url, destination_folder):
     os.makedirs(destination_folder, exist_ok=True)
 
     options = {
-        'extractor_args': {'youtube': {'player_client': ['android']}},
-        'format': 'bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/bestvideo[height<=1080]+bestaudio/best[height<=1080][ext=mp4]/best[height<=1080]/best',
+        'format': 'bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/bestvideo[height<=1080]+bestaudio/best[height<=1080][ext=mp4]/best[height<=1080]/best',        
         'hls_prefer_native': True,
         'allow_unplayable_formats': False,
         'force_generic_extractor': False,
